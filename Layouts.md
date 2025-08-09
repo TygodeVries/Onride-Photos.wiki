@@ -22,3 +22,6 @@ It also lists where all the player faces should be, what rendering type to use, 
 ```
 You can make these files using the editor at
 https://thesheep.dev/photo
+
+## Image Format
+The image format should be the name of the file in the `image folder`, excluding the `.png`
