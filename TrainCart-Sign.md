@@ -1,5 +1,6 @@
 Traincarts signs are as follows:  
-<img width="487" height="290" alt="image" src="https://github.com/user-attachments/assets/9c15a6ae-e2cf-46c0-a9c0-c36869d7a689" />
+<img width="567" height="332" alt="image" src="https://github.com/user-attachments/assets/b4467a30-c6c2-403f-b91e-fb2a7aef4777" />
+
 
 At the top should be the same as for other signs in TrainCarts.  
 The sign only works if it has power.
