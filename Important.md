@@ -1,1 +1,0 @@
-Its recommended to only take pictures when someone is in the cart, if you make pictures on loop, it could add up in file size (1 picture is around 30kb of data)   
