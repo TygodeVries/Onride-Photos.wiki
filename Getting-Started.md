@@ -1,4 +1,5 @@
 ## **Welcome to Onride Photos!**
+![A picture of a shop selling onride photos](https://raw.githubusercontent.com/TygodeVries/Onride-Photos/e6b1f3648aa2b28fbcb987e71b6bfdcc3e0d15d1/marketing/Shop.png)
 
 This plugin lets you take pictures of your guest to save memories made together. 
 Fully compatible with TrainCarts, TCCoasters and SkinRestorer.
