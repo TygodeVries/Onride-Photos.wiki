@@ -16,8 +16,9 @@ Pressing done should make a new itemframe
 
   
 ## Updating the train sign
-On your train sign, on the last line, you can now add to what display it should draw the picture to
+On your train sign, on the last line, you can now add to what display it should draw the picture to  
 In my case, that is 'ExampleDisplay'  
+**Please note that any names are case-sensitive  **
 <img width="285" height="171" alt="image" src="https://github.com/user-attachments/assets/ad60ae64-8abf-4af9-9f17-938b43ac5617" />
 
 Now, when an cart drives over the sign, the photo should appear on your display
