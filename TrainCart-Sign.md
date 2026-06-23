@@ -7,6 +7,7 @@ The sign only works if it has power.
 
 next up should be `photo`  
 This follows with the name of your `layout file!` (without the .json)  
+**All names are case-sensitive. Keep that in mind!**
 
 ```
 [!train]
